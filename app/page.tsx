@@ -3,6 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { useToast } from "@/components/ui/use-toast"
+import { Youtube } from 'lucide-react'
 
 export default function Component() {
   const { toast } = useToast()
@@ -38,10 +39,20 @@ export default function Component() {
             </div>
 
             {/* Description */}
-            <p className="text-gray-300 text-lg leading-relaxed mb-8">
-              Welcome TO Hope X I am Hope X, a tech enthusiasts, bot specialist, Elite tech security and Founder of Hope
-              X Explore my world
-            </p>
+            <div className="text-gray-300 text-lg leading-relaxed mb-8 text-left">
+              <p className="text-center mb-4">🌐 <strong>Welcome to Hope X – Your Tech Hub!</strong></p>
+              <p className="mb-4"><em>At Hope X, we bring you powerful tools and resources to level up your digital world:</em></p>
+              <ul className="list-none space-y-2 mb-4">
+                <li>• 🤖 Bot Deployments</li>
+                <li>• 🛠 Termux Tools & Scripts</li>
+                <li>• 📦 Premium APKs</li>
+                <li>• 🌍 Number Methods</li>
+                <li>• 💻 Tech Courses & Kits</li>
+                <li>and many more</li>
+              </ul>
+              <p className="mb-4"><em>Whether you're a beginner or pro, Hope X is built to empower your tech journey.</em></p>
+              <p className="text-center"><strong><em>Explore. Learn. Dominate.</em></strong></p>
+            </div>
           </div>
 
           {/* Buttons */}
@@ -62,17 +73,17 @@ export default function Component() {
               </Button>
               <Button
                 className="bg-cyan-500 hover:bg-cyan-600 text-white font-medium py-3 px-4 rounded-full"
-                onClick={() => window.open("https://t.me/@hope_xmd", "_blank")}
+                onClick={() => window.open("https://t.me/h_opeX", "_blank")}
               >
-                Telegram Contact
+                Contact the Mastermind
               </Button>
             </div>
 
             {/* Second row */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mx-auto max-w-md">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mx-auto max-w-md mb-6">
               <Button
                 className="bg-green-600 hover:bg-green-700 text-white font-medium py-3 px-4 rounded-full"
-                onClick={() => window.open("https://whatsapp.com/channel/0029Vb6POdNDZ4LWQEfwfj29", "_blank")}
+                onClick={() => window.open("https://whatsapp.com/channel/0029VbAbSj23mFYERb5YuA3H", "_blank")}
               >
                 WhatsApp Channel Backup
               </Button>
@@ -80,15 +91,26 @@ export default function Component() {
                 className="bg-gray-600 hover:bg-gray-500 text-white font-medium py-3 px-4 rounded-full"
                 onClick={handleComingSoonClick}
               >
-                Hope X Coming Soon
+                Hope XmD Bot
+              </Button>
+            </div>
+
+            {/* YouTube Button */}
+            <div className="flex justify-center">
+              <Button
+                className="bg-red-600 hover:bg-red-700 text-white font-medium py-3 px-6 rounded-full flex items-center gap-2"
+                onClick={() => window.open("https://www.youtube.com/@hopetechoff", "_blank")}
+              >
+                <Youtube className="w-5 h-5" />
+                YouTube Channel
               </Button>
             </div>
           </div>
 
           {/* Footer */}
           <div className="text-center mt-12 space-y-3">
-            <div className="text-gray-400 text-sm">© 2024 Hope X. All rights reserved.</div>
-            <div className="text-gray-500 text-xs">made by firekid</div>
+            <div className="text-gray-400 text-sm">© 2025 Hope X. All rights reserved.</div>
+            <div className="text-gray-500 text-xs">Made By Hope-X</div>
           </div>
         </Card>
       </div>
